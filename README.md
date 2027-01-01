@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Amiy Shukla</h1>
 <h3 align="center">Computer Science Engineering Student</h3>
 
-- 🔭 I’m currently working on **Gym-Landing page**
-
 - 🌱 I’m currently learning **DSA Java , Full stack development**
 
 - 👯 I’m looking to collaborate on **Open source contribution**
